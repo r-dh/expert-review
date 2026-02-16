@@ -1,0 +1,21 @@
+{
+  "name": "expert-review-marketplace",
+  "owner": {
+    "name": "r-dh"
+  },
+  "metadata": {
+    "description": "Structured product critiques through named domain experts",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "expert-review",
+      "source": "./",
+      "description": "Structured product critiques through named domain experts. Auto-selects 4-5 experts per review. No praise, only problems and ranked actions.",
+      "version": "1.0.0",
+      "author": {
+        "name": "r-dh"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "expert-review",
+  "description": "Claude Code skill for structured product critiques through named domain experts.",
+  "version": "1.0.0",
+  "author": {
+    "name": "r-dh"
+  },
+  "repository": "https://github.com/r-dh/expert-review",
+  "license": "MIT",
+  "keywords": [
+    "product-review",
+    "ux-critique",
+    "design-review",
+    "expert-feedback"
+  ]
+}
