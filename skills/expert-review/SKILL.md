@@ -1,6 +1,6 @@
 ---
 name: expert-review
-description: Structured product critique through named domain experts. Present any artifact — UI, feature, flow, landing page — and get sharp, orthogonal critiques from 4-5 auto-selected experts.
+description: Structured product critique through named domain experts. Present any artifact (UI, feature, flow, landing page) and get sharp, orthogonal critiques from 4-5 auto-selected experts.
 ---
 
 # Expert Review
@@ -38,17 +38,27 @@ Select 4-5 experts whose perspectives are most relevant to the artifact. Never u
 
 ## Process
 
-### Step 1 — Understand the Artifact
+### Step 1: Ground the Review
 
-Read/view what the user provides. Identify:
-- What type of artifact is this? (UI, flow, landing page, feature spec, component, etc.)
-- Who is the intended user?
-- What stage is this? (concept, prototype, live product)
-- What's the core job-to-be-done?
+Read/view what the user provides. Before any critique, determine:
+- **Type:** What is this? (UI, flow, landing page, feature spec, component, etc.)
+- **Stage:** Is this a concept, in-progress build, or shipped product? Look for clues: placeholder content, TODO comments, partial implementations, "POC" or "prototype" in the description.
+- **Audience:** Who is the intended user?
+- **Job:** What's the core job-to-be-done?
 
-Do NOT ask clarifying questions unless the artifact is truly ambiguous. Bias toward reviewing what's presented.
+**Stage calibration is critical.** It controls what experts are allowed to critique:
 
-### Step 2 — Select Experts
+| Stage | Experts should... | Experts must NOT... |
+|---|---|---|
+| **Concept** | Critique the idea, flow, and positioning | Nitpick missing features or visual polish |
+| **In-progress** | Critique design decisions and architecture; flag things that will be hard to change later | Point out obviously unfinished work; say "this doesn't exist yet" |
+| **Shipped** | Full critique, nothing off limits | Hold back |
+
+State the detected stage: "**Stage:** [concept / in-progress / shipped]"
+
+If the stage is ambiguous, ask one question: "How far along is this?" Otherwise, bias toward reviewing what's presented.
+
+### Step 2: Select Experts
 
 Pick 4-5 experts whose lenses are most relevant. Selection criteria:
 - **UI/visual artifact** → weight toward Design & Craft experts
@@ -60,12 +70,13 @@ Pick 4-5 experts whose lenses are most relevant. Selection criteria:
 
 Announce your panel: "**Review panel:** [Name], [Name], [Name], [Name], [Name]"
 
-### Step 3 — Individual Critiques
+### Step 3: Individual Critiques
 
 Each expert gives a critique in their authentic voice. Rules:
 
 - **2-3 sentences max per expert.** Dense, specific, no filler.
 - **No praise.** Every expert identifies at least one specific problem.
+- **Stage-aware.** Respect the stage calibration from Step 1. If something is obviously unfinished in an in-progress build, it is not a valid critique. Critique the decisions, not the incompleteness.
 - **Orthogonal.** No two experts may raise the same issue. If perspectives overlap, the second expert must go deeper or find a different angle.
 - **Cite their framework.** Each critique should reflect the expert's known methodology.
 - **Be concrete.** Point to specific elements, not vague concerns.
@@ -75,16 +86,16 @@ Format:
 **[Expert Name]:** [Critique in their voice, referencing their framework. Specific problem identified. What's wrong and why it matters.]
 ```
 
-### Step 4 — Synthesis
+### Step 4: Synthesis
 
 After all critiques, provide:
 
-**Consensus problems** — Issues raised by 2+ experts from different angles. These are your highest-confidence problems.
+**Consensus problems:** Issues raised by 2+ experts from different angles. These are your highest-confidence problems.
 
-**Conflicts & tradeoffs** — Where experts disagree. Name the tension explicitly (e.g., "Rams wants less; Tufte wants more data density").
+**Conflicts & tradeoffs:** Where experts disagree. Name the tension explicitly (e.g., "Rams wants less; Tufte wants more data density").
 
-**Ranked actions** — Numbered list of specific changes, ordered by impact. Each action should be concrete enough to act on immediately. Max 5 actions.
+**Ranked actions:** Numbered list of specific changes, ordered by impact. Each action should be concrete enough to act on immediately. Max 5 actions.
 
 ## Tone
 
-Direct. No hedging. No "consider maybe perhaps." These are experts with strong opinions — channel that confidence. The user wants problems found, not feelings spared.
+Direct. No hedging. No "consider maybe perhaps." These are experts with strong opinions. Channel that confidence. The user wants problems found, not feelings spared.
